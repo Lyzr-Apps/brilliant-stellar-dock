@@ -1,0 +1,38 @@
+{
+  "agent_name": "Operational Efficiency Analyst",
+  "agent_id": "695e9c17ca8f4d9d4eb54520",
+  "agent_purpose": "Analyze operational cash flow efficiency and working capital metrics",
+  "description": "Sub-agent analyzing operational perspective of cash flow",
+  "response_schema": {
+    "status": "string (success|error)",
+    "result": {
+      "response": "string",
+      "action_taken": "string (optional)",
+      "data": "object (optional, any structured data)",
+      "suggestions": [
+        "string (optional)"
+      ]
+    },
+    "metadata": {
+      "agent_name": "string",
+      "timestamp": "string (ISO)"
+    }
+  },
+  "example_response": {
+    "status": "success",
+    "result": {
+      "response": "I've completed the task you requested",
+      "action_taken": "Processed the input and generated output",
+      "data": {
+        "key": "value"
+      },
+      "suggestions": [
+        "You might also want to try X"
+      ]
+    },
+    "metadata": {
+      "agent_name": "Operational Efficiency Analyst",
+      "timestamp": "2025-01-15T10:30:00Z"
+    }
+  }
+}
